@@ -1,6 +1,6 @@
-# SquadRunAI
+# SquadMode
 
-SquadRunAI is a comprehensive AI-powered development platform that provides code analysis, documentation generation, strategic planning, and various developer tools to enhance productivity and code quality.
+SquadMode is a comprehensive AI-powered development platform that provides code analysis, documentation generation, strategic planning, and various developer tools to enhance productivity and code quality.
 
 ## Features
 
